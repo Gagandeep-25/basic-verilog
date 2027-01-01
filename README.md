@@ -1,5 +1,34 @@
 # Basic Verilog Modules
 
+`VERILOG` · `DIGITAL-DESIGN`
+
+Arithmetic and sequential RTL exercises including a Booth multiplier and a three-bit counter.
+
+## How it works
+
+The counter updates all three bits on one rising clock edge. Its positive reset edge clears the register asynchronously. This is a synchronous counter with asynchronous reset.
+
+**Clock and reset → Counter register → Three bit output**
+
+[Start with the source](async_up_counter.v) · [Related implementation](booth_multiplier_4bit.v)
+
+## Suggested validation
+
+Check wrap from seven to zero and pulse reset between clock edges. Exhaustively compare all 256 four-bit multiplier input pairs against signed arithmetic.
+
+## Review note
+
+The counter filename suggests ripple clocking. Clarify the reset distinction in teaching notes and keep file paths stable.
+
+---
+
+[Gagandeep L S](https://github.com/Gagandeep-25) · [Project files](https://github.com/Gagandeep-25/basic-verilog)
+
+---
+
+<details>
+<summary>Original project notes and supporting material</summary>
+
 ## Overview
 
 This repository contains **fundamental Verilog modules** and examples for learning HDL design. It includes basic building blocks and modules commonly used in digital design.
@@ -83,3 +112,5 @@ MIT License
 ## Author
 
 Gagandeep-25
+
+</details>
